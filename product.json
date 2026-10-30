@@ -35,16 +35,19 @@
     {
       "type": "temu",
       "name": "Number Checker",
-      "min": 1000,
+      "min": 1,
       "max": 100000,
       "fields": [
         "number",
         "activated"
-      ]
+      ],
+      "product_id": 72,
+      "min_billable_numbers": 1000,
+      "available": true
     }
   ],
   "pricing_url": "https://numberchecker.ai/pricing",
   "maintainer": "NumberChecker",
   "license": "MIT",
-  "last_reviewed": "2026-08-18"
+  "last_reviewed": "2026-10-30"
 }
